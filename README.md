@@ -5,6 +5,7 @@ A Convolutional Neural Network (CNN) for image classification using the CIFAR-10
 ## Project Overview
 
 This is a beginner-friendly project that implements a complete machine learning pipeline:
+
 - **Data Preparation** - Loading and normalizing image data from CIFAR-10
 - **Model Building** - Constructing a CNN architecture with convolutional and pooling layers
 - **Model Training** - Training the network on image data (20,000 training samples)
@@ -47,12 +48,14 @@ Output (10 classes)
 ## Installation
 
 1. Create a virtual environment:
+
 ```bash
 python -m venv venv
 venv\Scripts\activate  # Windows
 ```
 
 2. Install dependencies:
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -60,15 +63,19 @@ pip install -r requirements.txt
 ## Usage
 
 **Train the model from scratch:**
+
 ```bash
 python model_trainer.py
 ```
+
 This will download CIFAR-10 dataset, visualize samples, train for 10 epochs, and save the model.
 
 **Classify your own images:**
+
 ```bash
 python main.py
 ```
+
 Place your image file (horse.png, car.png, etc.) in the project directory and run this script.
 
 ## Files Description
